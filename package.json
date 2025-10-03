@@ -1,0 +1,31 @@
+{
+  "name": "yoidore-sanpo-michi",
+  "version": "1.0.0",
+  "description": "愛知県常滑市の酔いどれ散歩道企画ホームページ",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint",
+    "export": "next build && next export"
+  },
+  "dependencies": {
+    "next": "^14.0.0",
+    "react": "^18.0.0",
+    "react-dom": "^18.0.0"
+  },
+  "devDependencies": {
+    "eslint": "^8.0.0",
+    "eslint-config-next": "^14.0.0"
+  },
+  "keywords": [
+    "常滑市",
+    "酔いどれ散歩道",
+    "せんべろ",
+    "街歩き",
+    "地域活性化"
+  ],
+  "author": "酔いどれ散歩道実行委員会",
+  "license": "MIT"
+}
